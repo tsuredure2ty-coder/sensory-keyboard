@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sensory Keyboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="mode-indicator" class="standby">STANDBY</div>
+
+    <div id="overlay">
+        <div id="instructions">
+            <h1>SENSORY KEYBOARD</h1>
+            <p>クリックして開始</p>
+            <p>1〜8: Sub Bass / Q〜I: Pluck Lead</p>
+            <p>A〜K: Ambient Pad / Z〜M: Percussion</p>
+            <p>SPACE: EXPLOSION / R: RECORD / P: PLAYBACK</p>
+            <p>S: SAVE / L: LOAD / ESC: STANDBY</p>
+        </div>
+    </div>
+
+    <canvas id="visual-canvas"></canvas>
+
+    <script src="audio.js"></script>
+    <script src="visual.js"></script>
+    <script src="recorder.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
